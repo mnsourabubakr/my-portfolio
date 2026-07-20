@@ -1,0 +1,20 @@
+Place your existing images in this folder with these exact names:
+
+tool-01-isolated-footing.png
+tool-02-column-rebar.png
+tool-03-cad-rebar.png
+tool-05-foundation.png
+tool-06-columns.png
+tool-07-slabs.png
+tool-08-beams.png
+tool-09-navigator.png
+tool-10-room-wizard.png
+tool-11-instance-params.png
+tool-12-type-params.png
+tool-13-leg-generator.png
+tool-14-selection-parameter.png
+tool-15-clash-visualizer.png
+tool-16-sql-doors.png
+My Picture.png
+
+Tool 04 (Rebar Visibility Control) intentionally has no image.
